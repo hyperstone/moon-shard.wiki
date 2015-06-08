@@ -8,3 +8,6 @@
 - [ ] YouTube
 - [ ] GitHub
 - [ ] RSS
+- [ ] WebHooks
+- [ ] Custom Server Events
+- [ ] IFTTT
