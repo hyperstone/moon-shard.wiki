@@ -11,3 +11,10 @@
 :arrow_right: {email: String, password: String}
 
 :arrow_left: Boolean
+
+
+## Logout
+
+:arrow_right: {}
+
+:arrow_left: Boolean
