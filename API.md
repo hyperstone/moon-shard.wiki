@@ -1,13 +1,13 @@
 
 ## Register
 
--> {email: String, username: String, password: String, secret: String}
+:arrow_right: {email: String, username: String, password: String, secret: String}
 
-<- Boolean
+:arrow_left: Boolean
 
 
 ## Login
 
--> {email: String, password: String}
+:arrow_right: {email: String, password: String}
 
-<- Boolean
+:arrow_left: Boolean
