@@ -1,6 +1,6 @@
 
-Register
+## Register
 
-->{email: String, username: String, password: String, secret: String}
+-> {email: String, username: String, password: String, secret: String}
 
-<-Boolean
+<- Boolean
