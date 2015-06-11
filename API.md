@@ -22,4 +22,5 @@
 ## Verify
 
 :arrow_right: callback
+
 :arrow_left: err, data
