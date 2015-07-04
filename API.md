@@ -1,26 +1,35 @@
 
-## Register
+## register
 
 :arrow_right: {email: String, username: String, password: String, secret: String}, callback
 
-:arrow_left: err, data
 
-
-## Login
+## login
 
 :arrow_right: {email: String, password: String}, callback
 
-:arrow_left: err, data
 
-
-## Logout
+## logout
 
 :arrow_right: callback
 
-:arrow_left: err, data
 
-## Verify
+## verify_session
 
 :arrow_right: callback
 
-:arrow_left: err, data
+
+## verify_email
+
+:arrow_right: {email: String}, callback
+
+
+## set_settings
+
+:arrow_right: {/* settings */}, callback
+
+
+## get_settings
+
+:arrow_right: callback
+
