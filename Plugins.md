@@ -23,5 +23,3 @@
 ## isup.check
 
 :arrow_right: {name: String}, callback
-
-:arrow_left: err, data
